@@ -64,6 +64,14 @@
     "endpoint": "https://observability.mcp.cloudflare.com/sse"
   },
   {
+    "id": "health-vietnam-mcp",
+    "name": "Health Vietnam MCP Server",
+    "description": "Zero-auth read-only medical & clinical nutrition MCP (calculators and 15-lang directory)",
+    "category": "ai-ml",
+    "website": "https://healthvietnam.com",
+    "endpoint": "https://healthvietnam.com/mcp"
+  },
+  {
     "id": "palisade-dmarc-agent",
     "name": "Palisade DMARC Agent",
     "description": "AI-powered management for DMARC, SPF, DKIM, BIMI, MTA-STS, DNS, and email authentication",
